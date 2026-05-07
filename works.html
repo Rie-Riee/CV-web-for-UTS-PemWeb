@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>My Works - Naysha's Scrapbook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bg-music" loop><source src="Like the Movies (Instrumental).mp3" type="audio/mpeg"></audio>
+    <div class="music-control" onclick="toggleMusic()">
+        <span id="music-icon">🎵</span> <span id="music-status">OFF</span>
+    </div>
+
+    <div class="book-container">
+        <nav class="side-tabs">
+            <a href="index.html" class="tab-btn">Home</a>
+            <a href="about.html" class="tab-btn">About</a>
+            <a href="experience.html" class="tab-btn">Exp</a>
+            <a href="works.html" class="tab-btn active">Works</a>
+            <a href="contact.html" class="tab-btn">Contact
+            <a href="#" class="tab-btn" onclick="alert('Coming Soon! Sabar ya, Naysha lagi pilih-pilih lagu favorit nih... ✨')">Playlist</a>
+            <a href="guestbook.html" class="tab-btn">Guestbook</a>
+        </nav>
+        
+        <main class="page-content" id="scroll-area">
+            <div class="about-container">
+                <div class="title-box reveal"><h2>MY PROJECT WORKS</h2></div>
+                <p class="reveal" style="font-size: 0.9rem; color: #666; margin: 0 auto 20px auto;">*Click on the photo to view it in full size</p>
+                
+                <div class="works-grid">
+                    <!-- Kasih class reveal di setiap polaroid-link -->
+                    <a href="figma1.png" target="_blank" class="polaroid-link tape-pink rotate-left reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="figma1.png" alt="UI/UX Project 1"></div>
+                            <p class="caption">UI/UX Design #1</p>
+                        </div>
+                    </a>
+
+                    <a href="tinkercad.png" target="_blank" class="polaroid-link tape-pink rotate-right reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="tinkercad.png" alt="Tinkercad Project"></div>
+                            <p class="caption">Tinkercad Design</p>
+                        </div>
+                    </a>
+
+                    <a href="figma2.png" target="_blank" class="polaroid-link tape-pink rotate-left-slight reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="figma2.png" alt="UI/UX Project 2"></div>
+                            <p class="caption">UI/UX Design #2</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="title-box reveal" style="background:var(--green); margin-top: 50px;">
+                    <h2>CANVA DESIGNS</h2>
+                </div>
+
+                <div class="works-grid">
+                    <a href="canva1.jpeg" target="_blank" class="polaroid-link tape-green rotate-right-slight reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="canva1.jpeg" alt="Poster 1"></div>
+                            <p class="caption">Poster #1</p>
+                        </div>
+                    </a>
+                    <a href="canva2.jpeg" target="_blank" class="polaroid-link tape-green rotate-left reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="canva2.jpeg" alt="Poster 2"></div>
+                            <p class="caption">Poster #2</p>
+                        </div>
+                    </a>
+                    <a href="canva3.jpeg" target="_blank" class="polaroid-link tape-green rotate-right reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="canva3.jpeg" alt="Poster 3"></div>
+                            <p class="caption">Poster #3</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="title-box reveal" style="background:var(--blue); margin-top: 50px;">
+                    <h2>DIGITAL ART</h2>
+                </div>
+
+                <div class="works-grid">
+                    <a href="Art1.jpeg" target="_blank" class="polaroid-link tape-blue rotate-left-slight reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="Art1.jpeg" alt="Digital Art 1"></div>
+                            <p class="caption">Character Art #1</p>
+                        </div>
+                    </a>
+                    <a href="Art2.jpeg" target="_blank" class="polaroid-link tape-blue rotate-right-slight reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="Art2.jpeg" alt="Digital Art 2"></div>
+                            <p class="caption">Character Art #2</p>
+                        </div>
+                    </a>
+                    <a href="Art3.jpeg" target="_blank" class="polaroid-link tape-blue rotate-left reveal">
+                        <div class="polaroid">
+                            <div class="photo-area"><img src="Art3.jpeg" alt="Digital Art 3"></div>
+                            <p class="caption">Character Art #3</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="reveal" style="margin-top: 50px;">
+                    <a href="contact.html" class="next-btn">Contact Me -></a>
+                </div>
+                <div style="height:50px;"></div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

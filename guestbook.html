@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Guestbook - Naysha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bg-music" loop><source src="Like the Movies (Instrumental).mp3" type="audio/mpeg"></audio>
+    <div class="music-control" onclick="toggleMusic()">
+        <span id="music-icon">🎵</span> <span id="music-status">OFF</span>
+    </div>
+
+    <div id="successOverlay" class="success-full-page" style="display: none;">
+        <img src="SPONGEBOBgif.gif" 
+             style="width: 100%; height: 60%; object-fit: contain;" alt="Success GIF">
+        <div class="title-box">
+            <h1>Data Telah Berhasil di Kirim!</h1>
+        </div>
+        <button onclick="closeSuccess()" class="next-btn" style="margin-top: 20px; cursor: pointer;">Back to Form</button>
+    </div>
+
+    <div class="book-container">
+        <nav class="side-tabs">
+            <a href="index.html" class="tab-btn">Home</a>
+            <a href="about.html" class="tab-btn">About</a>
+            <a href="experience.html" class="tab-btn">Exp</a>
+            <a href="works.html" class="tab-btn">Works</a>
+            <a href="contact.html" class="tab-btn">Contact</a>
+            <a href="#" class="tab-btn" onclick="alert('Coming Soon! Sabar ya, Naysha lagi pilih-pilih lagu favorit nih... ✨')">Playlist</a>
+            <a href="guestbook.html" class="tab-btn active">Guestbook</a>
+        </nav>
+        
+        <main class="page-content">
+            <div class="title-box reveal"><h2>GUESTBOOK</h2></div>
+            <p class="reveal" style="font-weight:bold; margin-bottom: 20px;">Leave a message for me! ✨</p>
+
+            <form id="guestForm" class="guestbook-container reveal" onsubmit="showSuccess(event)">
+                <div class="input-group">
+                    <label>Your Name *</label>
+                    <input type="text" id="name" class="guest-input" placeholder="Siapa namamu?" required>
+                </div>
+                <div class="input-group">
+                    <label>Email Address *</label>
+                    <input type="email" id="email" class="guest-input" placeholder="Biar bisa kenalan..." required>
+                </div>
+                <div class="input-group">
+                    <label>Message/Feedback *</label>
+                    <textarea id="message" class="guest-input" rows="4" placeholder="Ketik pesanmu di sini..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">SEND MESSAGE 💌</button>
+            </form>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+        function showSuccess(event) {
+            event.preventDefault(); 
+            document.getElementById('successOverlay').style.display = 'flex';
+            document.getElementById('guestForm').reset();
+        }
+
+        function closeSuccess() {
+            document.getElementById('successOverlay').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

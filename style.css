@@ -1,0 +1,371 @@
+/* =========================================
+   1. DASAR & WARNA
+   ========================================= */
+:root {
+    --pink: #FFC2D1; --yellow: #FFE5B4; --blue: #A2D2FF; 
+    --green: #CAE9E0; --white: #ffffff; --dark: #333333;
+}
+
+body {
+    margin: 0; background-color: var(--blue) !important;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex; justify-content: center; align-items: center; 
+    height: 100vh; overflow: hidden;
+}
+
+.book-container { display: flex; width: 95vw; height: 90vh; max-width: 1200px; position: relative; }
+
+.side-tabs { display: flex; flex-direction: column; gap: 10px; padding-top: 40px; }
+.tab-btn {
+    text-decoration: none; color: var(--dark); background: var(--yellow);
+    padding: 15px 25px; border: 3px solid var(--dark); border-right: none;
+    border-radius: 15px 0 0 15px; font-weight: bold; transition: 0.3s;
+}
+.tab-btn.active { background: var(--pink) !important; transform: translateX(5px); padding-right: 35px; }
+
+.page-content {
+    flex-grow: 1; background: white !important; border: 8px solid white; outline: 4px solid var(--dark);
+    border-radius: 0 30px 30px 30px; padding: 35px; overflow-y: auto; position: relative;
+    background-image: radial-gradient(var(--green) 1px, transparent 1px); background-size: 25px 25px;
+    display: flex; flex-direction: column; align-items: center;
+}
+
+/* =========================================
+   2. HOME PAGE (PRESISI TENGAH)
+   ========================================= */
+.home-layout {
+    display: flex; flex-direction: column; align-items: center;
+    justify-content: center; height: 100%; gap: 15px; text-align: center;
+}
+.profile-frame-home {
+    width: 200px !important; height: 260px !important;
+    border: 4px solid var(--dark); border-radius: 20px;
+    background: var(--green); overflow: hidden;
+    transform: rotate(-3deg); box-shadow: 10px 10px 0 var(--dark); margin-bottom: 5px;
+}
+.profile-frame-home img { width: 100%; height: 100%; object-fit: cover; }
+
+/* =========================================
+   3. ABOUT (SKILLS, VIDEO, SONGS)
+   ========================================= */
+.id-card { 
+    display: flex !important; flex-direction: row !important; align-items: center;
+    gap: 30px; background: var(--yellow); border: 4px solid var(--dark); 
+    padding: 20px; width: 95%; box-shadow: 10px 10px 0 var(--dark); margin-bottom: 25px;
+}
+.id-photo { 
+    width: 120px !important; 
+    height: 150px !important; 
+    border: 3px solid var(--dark); 
+    border-radius: 10px; 
+    overflow: hidden; 
+    flex-shrink: 0; 
+    background: #fff; /* Biar kalau gambar loading, nggak abu-abu suram */
+}
+
+/* WAJIB ADA: Biar fotonya muncul penuh di kotak */
+.id-photo img { 
+    width: 100% !important; 
+    height: 100% !important; 
+    object-fit: cover !important; 
+    display: block;
+}
+
+.about-grid-layout { display: grid !important; grid-template-columns: 1.6fr 1fr !important; gap: 20px; width: 95%; margin-bottom: 25px; }
+
+.software-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 15px; }
+.software-item {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: white; border: 2px solid var(--dark); padding: 8px; border-radius: 10px; height: 85px;
+}
+.software-item img { width: 35px !important; height: 35px !important; object-fit: contain !important; }
+.software-item span { font-size: 0.65rem; font-weight: bold; margin-top: 5px; }
+
+/* Update Video - Paksa Muncul Kotak Landscape */
+.video-container {
+    width: 100% !important; /* Paksa ambil lebar penuh kertas */
+    max-width: 500px !important; 
+    aspect-ratio: 16 / 9; /* Standar YouTube */
+    min-height: 250px; /* Jaminan biar nggak jadi garis tipis */
+    margin: 20px auto !important;
+    border: 4px solid #333333 !important;
+    border-radius: 20px !important;
+    overflow: hidden !important;
+    box-shadow: 10px 10px 0 #333333 !important;
+    background: #000 !important;
+    display: block !important; /* Keluar dari pengaruh flex induk jika perlu */
+}
+
+.video-container iframe {
+    width: 100% !important;
+    height: 100% !important;
+    border: none !important;
+}
+
+.song-card { 
+    background: var(--yellow) !important; border: 3px solid var(--dark) !important; 
+    border-radius: 15px; padding: 15px; width: 95%; box-shadow: 6px 6px 0 var(--dark); 
+    margin-bottom: 15px; display: flex; flex-direction: column; gap: 8px;
+}
+
+/* =========================================
+   4. EXPERIENCE (TABLE & CERTS)
+   ========================================= */
+.exp-table {
+    width: 95% !important; border-collapse: collapse !important; 
+    background: white !important; border: 4px solid var(--dark) !important;
+    box-shadow: 8px 8px 0 var(--dark); margin: 20px 0;
+}
+.exp-table th, .exp-table td { border: 3px solid var(--dark) !important; padding: 12px; text-align: left; }
+.exp-table th { background: var(--yellow) !important; }
+
+.cert-link {
+    text-decoration: none; color: var(--dark); display: block; width: 95%;
+}
+.cert-card { 
+    background: var(--yellow); border: 3px solid var(--dark); border-radius: 15px; 
+    padding: 15px; box-shadow: 5px 5px 0 var(--dark); margin-bottom: 15px; 
+    font-weight: bold; transition: 0.2s; text-align: left;
+}
+.cert-card:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--dark); background: var(--pink); }
+
+/* =========================================
+   5. UI ELEMENTS
+   ========================================= */
+.title-box { background: var(--pink); border: 3px solid var(--dark); padding: 10px 25px; box-shadow: 6px 6px 0 var(--dark); transform: rotate(2deg); margin-bottom: 15px; }
+.next-btn { text-decoration: none; color: var(--dark); background: var(--green); padding: 12px 30px; border: 3px solid var(--dark); border-radius: 50px; font-weight: bold; box-shadow: 5px 5px 0 var(--dark); display: inline-block; }
+.music-control { position: fixed; top: 20px; right: 20px; background: var(--yellow); padding: 10px 20px; border: 3px solid var(--dark); border-radius: 50px; cursor: pointer; z-index: 1000; font-weight: bold; }
+
+/* =========================================
+   6. WORKS PAGE (POLAROID MANTAP)
+   ========================================= */
+.works-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important; 
+    /* Lebarkan jarak antar foto biar nggak ciuman */
+    gap: 40px !important; 
+    width: 95% !important;
+    padding: 30px 10px !important;
+    justify-items: center;
+    align-items: start;
+}
+
+.polaroid-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    width: 100%;
+    max-width: 190px !important; 
+    position: relative;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.polaroid {
+    background: white;
+    padding: 10px 10px 25px 10px !important;
+    border: 1px solid #ddd;
+    box-shadow: 8px 8px 0 rgba(0,0,0,0.1);
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.photo-area {
+    width: 100%;
+    height: 140px !important; 
+    background: #eee;
+    overflow: hidden;
+    border: 2px solid var(--dark);
+}
+
+.photo-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caption {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 20px;
+    color: var(--dark);
+}
+
+/* --- Variasi Washi Tape (Solasi) --- */
+.polaroid::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: 30%;
+    width: 90px;
+    height: 35px;
+    z-index: 2;
+    transform: rotate(-5deg);
+    opacity: 0.8;
+}
+
+/* Washi Pink (Buat Project) */
+.tape-pink .polaroid::before { background: var(--pink); box-shadow: 2px 2px 0 rgba(0,0,0,0.1); }
+
+/* Washi Green (Buat Canva) */
+.tape-green .polaroid::before { background: var(--green); box-shadow: 2px 2px 0 rgba(0,0,0,0.1); }
+
+/* Washi Blue (Buat Digital Art) */
+.tape-blue .polaroid::before { background: var(--blue); box-shadow: 2px 2px 0 rgba(0,0,0,0.1); }
+
+/* --- Variasi Rotasi Polaroid --- */
+.rotate-left { transform: rotate(-3deg); }
+.rotate-right { transform: rotate(3deg); }
+.rotate-left-slight { transform: rotate(-1deg); }
+.rotate-right-slight { transform: rotate(2deg); }
+
+/* =========================================
+   7. CONTACT PAGE (FIXED CENTER)
+   ========================================= */
+.contact-wrapper {
+    text-align: center;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-text {
+    max-width: 500px;
+    margin: 10px 0;
+}
+
+.contact-text p {
+    font-weight: bold;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.contact-links {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap; /* Supaya kalau layar sempit, dia turun ke bawah tapi tetep nengah */
+    margin-top: 20px;
+}
+
+.sticker-btn {
+    text-decoration: none;
+    color: var(--dark);
+    padding: 12px 25px;
+    font-weight: bold;
+    border: 3px solid var(--dark);
+    box-shadow: 5px 5px 0 var(--dark);
+    transition: 0.2s;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.sticker-btn:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 8px 8px 0 var(--dark);
+}
+
+.btn-pink { background: var(--pink) !important; transform: rotate(-2deg); }
+.btn-yellow { background: var(--yellow) !important; transform: rotate(3deg); }
+.btn-green { background: var(--green) !important; transform: rotate(-1deg); }
+
+.footer-credit {
+    margin-top: 50px;
+    font-size: 0.75rem;
+    color: #888;
+}
+
+/* =========================================
+   8. GUESTBOOK & FORM STYLING
+   ========================================= */
+.guestbook-container {
+    width: 90%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 8px;
+}
+
+.input-group label {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.guest-input {
+    padding: 12px;
+    border: 3px solid var(--dark);
+    font-family: 'Courier New', Courier, monospace;
+    background: var(--white);
+    box-shadow: 4px 4px 0 var(--dark);
+    outline: none;
+}
+
+.guest-input:focus {
+    background: var(--yellow);
+}
+
+.submit-btn {
+    background: var(--pink);
+    color: var(--dark);
+    padding: 15px;
+    border: 3px solid var(--dark);
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+    box-shadow: 6px 6px 0 var(--dark);
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 var(--dark);
+    background: var(--green);
+}
+
+/* Page Success GIF */
+.success-full-page {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.95); /* Putih bersih agak transparan */
+    display: none; /* Kita kontrol lewat JS */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000; /* Paling depan */
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.success-full-page h1 {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* --- ANIMASI POP-UP --- */
+.reveal {
+    opacity: 0;
+    transform: translateY(20px); /* Muncul dikit dari bawah */
+    transition: all 0.6s ease-out; /* Gerakan halus */
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}

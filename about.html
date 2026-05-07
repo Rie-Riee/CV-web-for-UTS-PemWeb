@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me - Naysha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bg-music" loop><source src="Like the Movies (Instrumental).mp3" type="audio/mpeg"></audio>
+    <div class="music-control" onclick="toggleMusic()">
+        <span id="music-icon">🎵</span> <span id="music-status">OFF</span>
+    </div>
+
+    <div class="book-container">
+        <nav class="side-tabs">
+            <a href="index.html" class="tab-btn">Home</a>
+            <a href="about.html" class="tab-btn active">About</a>
+            <a href="experience.html" class="tab-btn">Exp</a>
+            <a href="works.html" class="tab-btn">Works</a>
+            <a href="contact.html" class="tab-btn">Contact</a>
+            <a href="#" class="tab-btn" onclick="alert('Coming Soon! Sabar ya, Naysha lagi pilih-pilih lagu favorit nih... ✨')">Playlist</a>
+            <a href="guestbook.html" class="tab-btn">Guestbook</a>
+        </nav>
+        
+        <main class="page-content" id="scroll-area">
+            <div class="id-card reveal">
+                <div class="id-photo"><img src="Myself2.jpeg" alt="Naysha"></div>
+                <div class="id-details">
+                    <h2 style="margin:0 0 10px 0;">About Me:</h2>
+                    <ul style="margin:0; padding-left:20px;">
+                        <li><strong>Name   :</strong> Naysha Salsabila Pirman_202432075</li>
+                        <li><strong>Major:</strong> Sistem Informasi IT-PLN</li>
+                        <li><strong>Likes:</strong> Project Sekai, Vocaloid, My Little Pony, Anime, Music</li>
+                        <li><strong>MBTI   :</strong> ENFP</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="about-grid-layout reveal">
+                <div style="background:var(--green); border:3px dashed var(--dark); padding:15px; box-shadow:5px 5px 0 var(--dark);">
+                    <h3 style="margin:0;">Technical Skills:</h3>
+                    <div class="software-grid">
+                        <div class="software-item"><img src="Figma.jpg"><span>Figma</span></div>
+                        <div class="software-item"><img src="vscode.jpg"><span>VS Code</span></div>
+                        <div class="software-item"><img src="IbisPaint.jpg"><span>Ibis Paint</span></div>
+                        <div class="software-item"><img src="capcut.png"><span>CapCut</span></div>
+                        <div class="software-item"><img src="Canva.jpg"><span>Canva</span></div>
+                        <div class="software-item"><img src="office.jpg"><span>Office</span></div>
+                    </div>
+                </div>
+                <div style="background:var(--pink); border:3px dashed var(--dark); padding:15px; box-shadow:5px 5px 0 var(--dark);">
+                    <h3>Languages:</h3>
+                    <p><strong>Indonesian:</strong> Native</p>
+                    <p><strong>English:</strong> InsyaAllah Professional</p>
+                </div>
+            </div>
+
+
+<div class="title-box reveal"><h2>MY VIDEO</h2></div>
+
+<div class="video-container reveal">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nq_x3D0_lgw?si=KjH-SUnqsr_htCMP" 
+    title="YouTube video player" 
+    frameborder="0" allow="accelerometer; autoplay; 
+    clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div> <br>
+
+            <div class="title-box reveal"><h2>FAVORITE SONGS</h2></div>
+            <div class="song-card reveal">
+                <p style="margin:0; font-weight:bold;">🎵 Calendar Girl - Aikatsu</p>
+                <audio controls style="width:100%; height:35px;"><source src="アイカツEDテーマカレンダーガールノンクレジット映像.mp3" type="audio/mpeg"></audio>
+            </div>
+            <div class="song-card reveal">
+                <p style="margin:0; font-weight:bold;">🎵 One Small Thing - My Little Pony</p>
+                <audio controls style="width:100%; height:35px;"><source src="One Small Thing (Song) - My Little Pony_ The Movie [HD].mp3" type="audio/mpeg"></audio>
+            </div>
+
+            <div class="reveal" style="margin-top:20px;">
+                <a href="experience.html" class="next-btn">Next Page -></a>
+            </div>
+            <div style="height:40px;"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
